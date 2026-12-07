@@ -1,0 +1,7 @@
+# PrintFix Reset v1.3.1 — Manifesto Oficial SHA-256 (Pacotes de Clientes)
+# Gerado em: 2026-12-07 | Repositório: https://github.com/buiuph35-debug/printfix-reset-releases
+
+4d4f8303123c19c47fbc1ddad8c80995ed811b90860bafa12775aa69f20d2e2c  Setup_PrintFix_Reset_v1.3.1.exe
+9aa94b74ff82c01e97af24f8a008b36bccad44ef6c343c67aece0db7320493c3  PrintFix-Reset.exe
+f264026358998f375b7756348a757585bd110a043cd568770f73b6d8791b6bfc  Setup_PrintFix_Reset_Win7_8_v1.3.1.exe
+7832dccced9eff1f3b5f3afd3d84685232b39795c815a129e054eb364bb0ba28  PrintFix-Reset-Win7-8.exe
