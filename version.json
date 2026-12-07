@@ -1,69 +1,49 @@
 {
-  "version": "1.4.1",
+  "version": "1.4.2",
   "release_date": "2026-12-07",
-  "changelog": "v1.4.1 — Changelog Visual Premium, Progresso com Velocidade/ETA e Telemetria de Bancada:\n• [NOVO] Changelog Visual & Novidades Pós-Atualização: Modal de atualização redesenhado com cartões e tags coloridas (NOVO, MELHORIA, CORREÇÃO) e resumo automático após cada upgrade — reabrível clicando na versão no topo.\n• [MELHORIA] Auto-Updater com Velocidade (MB/s) e Tempo Restante: A barra de progresso agora exibe velocidade em tempo real (MB/s) e estimativa de conclusão (ETA), mantendo verificação obrigatória de integridade SHA-256.\n• [NOVO] Telemetria EEPROM & Limpar Histórico de Erros Fatais (Epson): Leitura de Limpezas (Manual/Timer/Power), Passes, Varreduras e Head ID na tela e no Laudo A4, mais o botão Limpar Histórico de Erros Fatais com backup automático pré-limpeza.\n• [MELHORIA] Busca Sem Acentos & Filtros Rápidos no Histórico de Resets: Encontre atendimentos por Cliente/O.S., modelo, serial, data ou ID com filtros rápidos por marca/status nas edições Win 10/11 e Win 7/8.1.\n• [CORREÇÃO] Placeholder Inicial/Ocupado (--%) Antes da 1ª Leitura: Corrige o marcador inicial e o estado ocupado para exibir '--%' e 'Aguardando 1ª leitura' / 'Aguardando conexão USB' em vez de '0%' ou 'Monocromática'.",
-  "changelog_en": "v1.4.1 — Visual Changelog, Speed/ETA Auto-Updater & Bench Telemetry:\n• [NEW] Visual Changelog & Post-Update Highlights: Redesigned update modal with structured cards and color badges (NEW, IMPROVED, FIX) plus a one-time post-update summary — reopen anytime by clicking the version badge.\n• [IMPROVED] Auto-Updater Live Speed (MB/s) & ETA: Download progress now displays real-time transfer speed (MB/s) and estimated time remaining (ETA) alongside mandatory SHA-256 verification.\n• [NEW] EEPROM Bench Telemetry & Clear Fatal Error History (Epson): Displays Cleaning counters (Manual/Timer/Power), Passes, Scans, and verified Head ID on-screen and in A4 reports, plus 1-click Clear Fatal Error History with automatic pre-clear backup.\n• [IMPROVED] Accent-Insensitive Search & Quick Filters in Reset History: Filter logs instantly across Client/W.O., model, serial, date, or ID with brand/status quick filters on both Win 10/11 and Win 7/8.1.\n• [FIX] Accurate Initial/Busy Placeholder (--%): Displays '--%' and 'Waiting for read' / 'Waiting for USB' before the first live printer read instead of misleading '0%' or 'Monochrome'.",
+  "changelog": "v1.4.2 — Head ID Oficial de 10 Caracteres (EcoTank) na Tela, Histórico e Laudo A4:\n• [NOVO] Head ID Oficial de 10 Caracteres na Tela e no Laudo PDF A4: Decodificação exata dos 6 bytes EEPROM + dígito verificador mod 37 (idêntico ao WIC Reset / etiqueta física) para toda a família EcoTank 0x800 (L3110, L3150, L3210, L3250, L3260, L4150, L4260, L5190, L5290, L1110, L1250, M1120, M2140, M3170, XP-3150 e série ET).\n• [MELHORIA] Botão Copiar Head ID em 1 Clique + Registro no Histórico de Resets: Copie o Head ID direto da tela principal (Win 10/11 e Win 7/8.1). O Head ID e a telemetria de bancada agora ficam salvos em cada atendimento do Histórico, pesquisáveis pela barra de busca, exportados no CSV e impressos no Laudo A4 do histórico.\n• [MELHORIA] Auto-Updater com Velocidade (MB/s), ETA e Changelog Visual: Mantém o modal de atualização com cartões coloridos, velocidade em tempo real (MB/s), tempo restante estimado (ETA) e validação SHA-256 obrigatória.",
+  "changelog_en": "v1.4.2 — Official 10-Character EcoTank Head ID On-Screen, History & A4 Report:\n• [NEW] Official 10-Character Head ID On-Screen & A4 PDF Report: Exact 6-byte EEPROM decoding + mod-37 check digit (matching WIC Reset and the physical printhead sticker) for EcoTank 0x800 models (L3110–L3260, L4150–L4260, L5190–L5290, L1110–L1250, M1120–M3170, XP-3150, and ET series).\n• [IMPROVED] 1-Click Copy Head ID + Saved in Reset History & CSV: Copy the Head ID right from the dashboard (Win 10/11 & Win 7/8.1). Head ID and bench telemetry are now persisted per Reset History entry, searchable, exported in CSV, and included in History A4 PDF reports.\n• [IMPROVED] Auto-Updater with Live Speed (MB/s), ETA & Visual Changelog: Includes structured visual changelog cards, real-time download speed (MB/s), estimated time remaining (ETA), and mandatory SHA-256 verification.",
   "highlights": [
     {
       "badge": "new",
-      "title": "Changelog Visual & Novidades Pós-Atualização",
-      "desc": "Modal de atualização redesenhado com cartões e tags coloridas (NOVO, MELHORIA, CORREÇÃO) e resumo automático após cada upgrade — reabrível clicando na versão no topo."
+      "title": "Head ID Oficial de 10 Caracteres na Tela e no Laudo PDF A4",
+      "desc": "Decodificação exata dos 6 bytes EEPROM + dígito verificador mod 37 (idêntico ao WIC Reset / etiqueta física) para toda a família EcoTank 0x800 (L3110, L3150, L3210, L3250, L3260, L4150, L4260, L5190, L5290, L1110, L1250, M1120, M2140, M3170, XP-3150 e série ET)."
     },
     {
       "badge": "improve",
-      "title": "Auto-Updater com Velocidade (MB/s) e Tempo Restante",
-      "desc": "A barra de progresso agora exibe velocidade em tempo real (MB/s) e estimativa de conclusão (ETA), mantendo verificação obrigatória de integridade SHA-256."
-    },
-    {
-      "badge": "new",
-      "title": "Telemetria EEPROM & Limpar Histórico de Erros Fatais (Epson)",
-      "desc": "Leitura de Limpezas (Manual/Timer/Power), Passes, Varreduras e Head ID na tela e no Laudo A4, mais o botão Limpar Histórico de Erros Fatais com backup automático pré-limpeza."
+      "title": "Botão Copiar Head ID em 1 Clique + Registro no Histórico de Resets",
+      "desc": "Copie o Head ID direto da tela principal (Win 10/11 e Win 7/8.1). O Head ID e a telemetria de bancada agora ficam salvos em cada atendimento do Histórico, pesquisáveis pela barra de busca, exportados no CSV e impressos no Laudo A4 do histórico."
     },
     {
       "badge": "improve",
-      "title": "Busca Sem Acentos & Filtros Rápidos no Histórico de Resets",
-      "desc": "Encontre atendimentos por Cliente/O.S., modelo, serial, data ou ID com filtros rápidos por marca/status nas edições Win 10/11 e Win 7/8.1."
-    },
-    {
-      "badge": "fix",
-      "title": "Placeholder Inicial/Ocupado (--%) Antes da 1ª Leitura",
-      "desc": "Corrige o marcador inicial e o estado ocupado para exibir '--%' e 'Aguardando 1ª leitura' / 'Aguardando conexão USB' em vez de '0%' ou 'Monocromática'."
+      "title": "Auto-Updater com Velocidade (MB/s), ETA e Changelog Visual",
+      "desc": "Mantém o modal de atualização com cartões coloridos, velocidade em tempo real (MB/s), tempo restante estimado (ETA) e validação SHA-256 obrigatória."
     }
   ],
   "highlights_en": [
     {
       "badge": "new",
-      "title": "Visual Changelog & Post-Update Highlights",
-      "desc": "Redesigned update modal with structured cards and color badges (NEW, IMPROVED, FIX) plus a one-time post-update summary — reopen anytime by clicking the version badge."
+      "title": "Official 10-Character Head ID On-Screen & A4 PDF Report",
+      "desc": "Exact 6-byte EEPROM decoding + mod-37 check digit (matching WIC Reset and the physical printhead sticker) for EcoTank 0x800 models (L3110–L3260, L4150–L4260, L5190–L5290, L1110–L1250, M1120–M3170, XP-3150, and ET series)."
     },
     {
       "badge": "improve",
-      "title": "Auto-Updater Live Speed (MB/s) & ETA",
-      "desc": "Download progress now displays real-time transfer speed (MB/s) and estimated time remaining (ETA) alongside mandatory SHA-256 verification."
-    },
-    {
-      "badge": "new",
-      "title": "EEPROM Bench Telemetry & Clear Fatal Error History (Epson)",
-      "desc": "Displays Cleaning counters (Manual/Timer/Power), Passes, Scans, and verified Head ID on-screen and in A4 reports, plus 1-click Clear Fatal Error History with automatic pre-clear backup."
+      "title": "1-Click Copy Head ID + Saved in Reset History & CSV",
+      "desc": "Copy the Head ID right from the dashboard (Win 10/11 & Win 7/8.1). Head ID and bench telemetry are now persisted per Reset History entry, searchable, exported in CSV, and included in History A4 PDF reports."
     },
     {
       "badge": "improve",
-      "title": "Accent-Insensitive Search & Quick Filters in Reset History",
-      "desc": "Filter logs instantly across Client/W.O., model, serial, date, or ID with brand/status quick filters on both Win 10/11 and Win 7/8.1."
-    },
-    {
-      "badge": "fix",
-      "title": "Accurate Initial/Busy Placeholder (--%)",
-      "desc": "Displays '--%' and 'Waiting for read' / 'Waiting for USB' before the first live printer read instead of misleading '0%' or 'Monochrome'."
+      "title": "Auto-Updater with Live Speed (MB/s), ETA & Visual Changelog",
+      "desc": "Includes structured visual changelog cards, real-time download speed (MB/s), estimated time remaining (ETA), and mandatory SHA-256 verification."
     }
   ],
-  "download_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.1/Setup_PrintFix_Reset_v1.4.1.exe",
-  "download_url_win7": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.1/Setup_PrintFix_Reset_Win7_8_v1.4.1.exe",
-  "portable_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.1/PrintFix-Reset.exe",
-  "portable_url_win7": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.1/PrintFix-Reset-Win7-8.exe",
-  "sha256_setup": "16bd2752e67d0160fb56dc88a1b0939da5771dd9453e84e4ee26a4678d7c648a",
-  "sha256_setup_win7": "fd8dc2bd709cc7114904427223f758500a26ad0fa9c2814dd9e113aa4493fdf6",
-  "sha256_portable": "c63f6ee304f8bab4a230789cfb639c18cfabd0885f7a6df7d1b4e54e3323e62f",
-  "sha256_portable_win7": "2040d959cd612d90c6c569c4f64f05afb7d04f46b76dfbb6cb56684a7e9f8de4",
-  "release_notes_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/tag/v1.4.1"
+  "download_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.2/Setup_PrintFix_Reset_v1.4.2.exe",
+  "download_url_win7": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.2/Setup_PrintFix_Reset_Win7_8_v1.4.2.exe",
+  "portable_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.2/PrintFix-Reset.exe",
+  "portable_url_win7": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.2/PrintFix-Reset-Win7-8.exe",
+  "sha256_setup": "9b7da83a7c6b21a055dd5ff0dc0ea775293dd70d3274be4bea06deffbcddc985",
+  "sha256_setup_win7": "dfb2d371a138e097a912c331702a47e0cbb78b91ccdd776410dab84a10642c80",
+  "sha256_portable": "1d3a9a7ceb664d84aa138229d2f0fa1f03a849b4e4951da5046b43869c389b32",
+  "sha256_portable_win7": "0cc17b3bf2b54a38ca92f1d9796a5ecb36ff9465f9e376ff859d862ed1e7499b",
+  "release_notes_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/tag/v1.4.2"
 }
