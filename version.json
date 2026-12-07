@@ -1,16 +1,15 @@
 {
-  "version": "1.3.1",
-  "min_version": "1.0.0",
+  "version": "1.4.0",
   "release_date": "2026-12-07",
-  "changelog": "• Novo botão Carga Inicial (Serviço) para Epson (Protocolo ESC | — igual WIC Reset / AdjProg): aciona o comando de fábrica 1B 7C ... 84 7B 42 0A usando automaticamente a chave de serviço de 2 bytes da placa lógica\n• Correção completa do status durante Eliminação de Tinta e Carga Inicial: proteção ajustada para 10 minutos, botão Atualizar não derruba mais o aviso ocupado enquanto a bomba trabalha e releitura automática da EEPROM ao finalizar\n• Aviso preventivo de almofada acima de 70% antes de iniciar Eliminação de Tinta ou Carga Inicial (evita corte do ciclo pelo firmware Epson)\n• Proteção contra limpeza fantasma no Spooler quando a impressora foi desconectada/desligada\n• Atualização em 1 Clique (Auto-Updater SHA-256) pronta para atualizar direto por dentro do PrintFix Reset",
-  "changelog_en": "• New Service Ink Charge button for Epson (Factory ESC | protocol — same as WIC Reset / AdjProg): sends 1B 7C ... 84 7B 42 0A using the auto-detected 2-byte logic-board factory key\n• Fixed status handling during Power Clean & Service Ink Charge: 10-minute protection window, manual Refresh preserves busy state while pumping, and automatic 1-shot EEPROM re-read on completion\n• Preventive waste-pad >= 70% warning before heavy ink flushes to avoid Epson firmware mid-cycle aborts\n• Guard against ghost Spooler jobs when the Epson printer was just unplugged/powered off\n• 1-Click In-App Auto-Updater (SHA-256 verified)",
-  "download_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/latest/download/Setup_PrintFix_Reset_v1.3.1.exe",
-  "download_url_win7": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/latest/download/Setup_PrintFix_Reset_Win7_8_v1.3.1.exe",
-  "portable_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/latest/download/PrintFix-Reset.exe",
-  "portable_url_win7": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/latest/download/PrintFix-Reset-Win7-8.exe",
-  "sha256_setup": "4d4f8303123c19c47fbc1ddad8c80995ed811b90860bafa12775aa69f20d2e2c",
-  "sha256_setup_win7": "f264026358998f375b7756348a757585bd110a043cd568770f73b6d8791b6bfc",
-  "sha256_portable": "9aa94b74ff82c01e97af24f8a008b36bccad44ef6c343c67aece0db7320493c3",
-  "sha256_portable_win7": "7832dccced9eff1f3b5f3afd3d84685232b39795c815a129e054eb364bb0ba28",
-  "release_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/latest"
+  "changelog": "v1.4.0 — Telemetria de Bancada EEPROM, Limpeza de Erros Fatais e Filtro Rápido:\n• Telemetria de Bancada Epson (EEPROM Direta): exibe contadores de limpeza (Manual / Timer / Power), Total de Passes do carro, Total de Varreduras do scanner e Head ID (nos modelos verificados), com inclusão automática no Laudo Técnico A4.\n• Novo botão Limpar Histórico de Erros Fatais (Epson — equivalente ao WIC Reset Fatal Error History), com backup JSON automático pré-limpeza, dupla confirmação e preservação total das almofadas.\n• Histórico de Resets turbinado nas duas edições (Win 10/11 e Win 7/8.1): busca sem acentos por Cliente/O.S., modelo, serial, data ou ID + filtros rápidos por marca/status e botão Limpar Filtro.\n• Correção visual no estado inicial/ocupado: exibe '--%' e 'Aguardando 1ª leitura' / 'Aguardando conexão USB' em vez de '0%' ou 'Monocromática' antes da primeira leitura real da impressora.",
+  "changelog_en": "v1.4.0 — EEPROM Bench Telemetry, Fatal Error Reset & Fast History Filters:\n• Epson EEPROM Bench Telemetry: displays head cleaning counters (Manual / Timer / Power), Total Print Passes, Total Scans, and verified Head ID, automatically included in the A4 Technical Report.\n• New Clear Fatal Error History button (Epson — equivalent to WIC Reset Fatal Error History) with automatic pre-clear JSON backup, read-back verification, and waste pad protection.\n• Upgraded Reset History search in both Win 10/11 and Win 7/8.1: accent-insensitive search across Client/W.O., model, serial, date, or ID plus quick brand/status filter pills.\n• Fixed initial busy/offline placeholder: displays '--%' and 'Waiting for read' / 'Waiting for USB' instead of misleading '0%' or 'Monochrome' prior to the first live read.",
+  "download_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.0/Setup_PrintFix_Reset_v1.4.0.exe",
+  "download_url_win7": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.0/Setup_PrintFix_Reset_Win7_8_v1.4.0.exe",
+  "portable_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.0/PrintFix-Reset.exe",
+  "portable_url_win7": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.0/PrintFix-Reset-Win7-8.exe",
+  "sha256_setup": "53c21b736852d7038528ccd6765398d8fcabf8cab9d712543b1d93ba9f720dfb",
+  "sha256_setup_win7": "da7c146650f96c08d1448ec7121be7c40d5ba03e6cdd9b7afa015596b74ac10f",
+  "sha256_portable": "d0b532d2ed1ef5e3a27b39e8bba44a146b21b05b2b15d4576b7021940dabce46",
+  "sha256_portable_win7": "d2f4f361d237858e0c550222ee73f04ee01caa11bf7088cb22a150b39093d5fe",
+  "release_notes_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/tag/v1.4.0"
 }
