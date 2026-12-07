@@ -1,15 +1,69 @@
 {
-  "version": "1.4.0",
+  "version": "1.4.1",
   "release_date": "2026-12-07",
-  "changelog": "v1.4.0 — Telemetria de Bancada EEPROM, Limpeza de Erros Fatais e Filtro Rápido:\n• Telemetria de Bancada Epson (EEPROM Direta): exibe contadores de limpeza (Manual / Timer / Power), Total de Passes do carro, Total de Varreduras do scanner e Head ID (nos modelos verificados), com inclusão automática no Laudo Técnico A4.\n• Novo botão Limpar Histórico de Erros Fatais (Epson — equivalente ao WIC Reset Fatal Error History), com backup JSON automático pré-limpeza, dupla confirmação e preservação total das almofadas.\n• Histórico de Resets turbinado nas duas edições (Win 10/11 e Win 7/8.1): busca sem acentos por Cliente/O.S., modelo, serial, data ou ID + filtros rápidos por marca/status e botão Limpar Filtro.\n• Correção visual no estado inicial/ocupado: exibe '--%' e 'Aguardando 1ª leitura' / 'Aguardando conexão USB' em vez de '0%' ou 'Monocromática' antes da primeira leitura real da impressora.",
-  "changelog_en": "v1.4.0 — EEPROM Bench Telemetry, Fatal Error Reset & Fast History Filters:\n• Epson EEPROM Bench Telemetry: displays head cleaning counters (Manual / Timer / Power), Total Print Passes, Total Scans, and verified Head ID, automatically included in the A4 Technical Report.\n• New Clear Fatal Error History button (Epson — equivalent to WIC Reset Fatal Error History) with automatic pre-clear JSON backup, read-back verification, and waste pad protection.\n• Upgraded Reset History search in both Win 10/11 and Win 7/8.1: accent-insensitive search across Client/W.O., model, serial, date, or ID plus quick brand/status filter pills.\n• Fixed initial busy/offline placeholder: displays '--%' and 'Waiting for read' / 'Waiting for USB' instead of misleading '0%' or 'Monochrome' prior to the first live read.",
-  "download_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.0/Setup_PrintFix_Reset_v1.4.0.exe",
-  "download_url_win7": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.0/Setup_PrintFix_Reset_Win7_8_v1.4.0.exe",
-  "portable_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.0/PrintFix-Reset.exe",
-  "portable_url_win7": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.0/PrintFix-Reset-Win7-8.exe",
-  "sha256_setup": "53c21b736852d7038528ccd6765398d8fcabf8cab9d712543b1d93ba9f720dfb",
-  "sha256_setup_win7": "da7c146650f96c08d1448ec7121be7c40d5ba03e6cdd9b7afa015596b74ac10f",
-  "sha256_portable": "d0b532d2ed1ef5e3a27b39e8bba44a146b21b05b2b15d4576b7021940dabce46",
-  "sha256_portable_win7": "d2f4f361d237858e0c550222ee73f04ee01caa11bf7088cb22a150b39093d5fe",
-  "release_notes_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/tag/v1.4.0"
+  "changelog": "v1.4.1 — Changelog Visual Premium, Progresso com Velocidade/ETA e Telemetria de Bancada:\n• [NOVO] Changelog Visual & Novidades Pós-Atualização: Modal de atualização redesenhado com cartões e tags coloridas (NOVO, MELHORIA, CORREÇÃO) e resumo automático após cada upgrade — reabrível clicando na versão no topo.\n• [MELHORIA] Auto-Updater com Velocidade (MB/s) e Tempo Restante: A barra de progresso agora exibe velocidade em tempo real (MB/s) e estimativa de conclusão (ETA), mantendo verificação obrigatória de integridade SHA-256.\n• [NOVO] Telemetria EEPROM & Limpar Histórico de Erros Fatais (Epson): Leitura de Limpezas (Manual/Timer/Power), Passes, Varreduras e Head ID na tela e no Laudo A4, mais o botão Limpar Histórico de Erros Fatais com backup automático pré-limpeza.\n• [MELHORIA] Busca Sem Acentos & Filtros Rápidos no Histórico de Resets: Encontre atendimentos por Cliente/O.S., modelo, serial, data ou ID com filtros rápidos por marca/status nas edições Win 10/11 e Win 7/8.1.\n• [CORREÇÃO] Placeholder Inicial/Ocupado (--%) Antes da 1ª Leitura: Corrige o marcador inicial e o estado ocupado para exibir '--%' e 'Aguardando 1ª leitura' / 'Aguardando conexão USB' em vez de '0%' ou 'Monocromática'.",
+  "changelog_en": "v1.4.1 — Visual Changelog, Speed/ETA Auto-Updater & Bench Telemetry:\n• [NEW] Visual Changelog & Post-Update Highlights: Redesigned update modal with structured cards and color badges (NEW, IMPROVED, FIX) plus a one-time post-update summary — reopen anytime by clicking the version badge.\n• [IMPROVED] Auto-Updater Live Speed (MB/s) & ETA: Download progress now displays real-time transfer speed (MB/s) and estimated time remaining (ETA) alongside mandatory SHA-256 verification.\n• [NEW] EEPROM Bench Telemetry & Clear Fatal Error History (Epson): Displays Cleaning counters (Manual/Timer/Power), Passes, Scans, and verified Head ID on-screen and in A4 reports, plus 1-click Clear Fatal Error History with automatic pre-clear backup.\n• [IMPROVED] Accent-Insensitive Search & Quick Filters in Reset History: Filter logs instantly across Client/W.O., model, serial, date, or ID with brand/status quick filters on both Win 10/11 and Win 7/8.1.\n• [FIX] Accurate Initial/Busy Placeholder (--%): Displays '--%' and 'Waiting for read' / 'Waiting for USB' before the first live printer read instead of misleading '0%' or 'Monochrome'.",
+  "highlights": [
+    {
+      "badge": "new",
+      "title": "Changelog Visual & Novidades Pós-Atualização",
+      "desc": "Modal de atualização redesenhado com cartões e tags coloridas (NOVO, MELHORIA, CORREÇÃO) e resumo automático após cada upgrade — reabrível clicando na versão no topo."
+    },
+    {
+      "badge": "improve",
+      "title": "Auto-Updater com Velocidade (MB/s) e Tempo Restante",
+      "desc": "A barra de progresso agora exibe velocidade em tempo real (MB/s) e estimativa de conclusão (ETA), mantendo verificação obrigatória de integridade SHA-256."
+    },
+    {
+      "badge": "new",
+      "title": "Telemetria EEPROM & Limpar Histórico de Erros Fatais (Epson)",
+      "desc": "Leitura de Limpezas (Manual/Timer/Power), Passes, Varreduras e Head ID na tela e no Laudo A4, mais o botão Limpar Histórico de Erros Fatais com backup automático pré-limpeza."
+    },
+    {
+      "badge": "improve",
+      "title": "Busca Sem Acentos & Filtros Rápidos no Histórico de Resets",
+      "desc": "Encontre atendimentos por Cliente/O.S., modelo, serial, data ou ID com filtros rápidos por marca/status nas edições Win 10/11 e Win 7/8.1."
+    },
+    {
+      "badge": "fix",
+      "title": "Placeholder Inicial/Ocupado (--%) Antes da 1ª Leitura",
+      "desc": "Corrige o marcador inicial e o estado ocupado para exibir '--%' e 'Aguardando 1ª leitura' / 'Aguardando conexão USB' em vez de '0%' ou 'Monocromática'."
+    }
+  ],
+  "highlights_en": [
+    {
+      "badge": "new",
+      "title": "Visual Changelog & Post-Update Highlights",
+      "desc": "Redesigned update modal with structured cards and color badges (NEW, IMPROVED, FIX) plus a one-time post-update summary — reopen anytime by clicking the version badge."
+    },
+    {
+      "badge": "improve",
+      "title": "Auto-Updater Live Speed (MB/s) & ETA",
+      "desc": "Download progress now displays real-time transfer speed (MB/s) and estimated time remaining (ETA) alongside mandatory SHA-256 verification."
+    },
+    {
+      "badge": "new",
+      "title": "EEPROM Bench Telemetry & Clear Fatal Error History (Epson)",
+      "desc": "Displays Cleaning counters (Manual/Timer/Power), Passes, Scans, and verified Head ID on-screen and in A4 reports, plus 1-click Clear Fatal Error History with automatic pre-clear backup."
+    },
+    {
+      "badge": "improve",
+      "title": "Accent-Insensitive Search & Quick Filters in Reset History",
+      "desc": "Filter logs instantly across Client/W.O., model, serial, date, or ID with brand/status quick filters on both Win 10/11 and Win 7/8.1."
+    },
+    {
+      "badge": "fix",
+      "title": "Accurate Initial/Busy Placeholder (--%)",
+      "desc": "Displays '--%' and 'Waiting for read' / 'Waiting for USB' before the first live printer read instead of misleading '0%' or 'Monochrome'."
+    }
+  ],
+  "download_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.1/Setup_PrintFix_Reset_v1.4.1.exe",
+  "download_url_win7": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.1/Setup_PrintFix_Reset_Win7_8_v1.4.1.exe",
+  "portable_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.1/PrintFix-Reset.exe",
+  "portable_url_win7": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.1/PrintFix-Reset-Win7-8.exe",
+  "sha256_setup": "16bd2752e67d0160fb56dc88a1b0939da5771dd9453e84e4ee26a4678d7c648a",
+  "sha256_setup_win7": "fd8dc2bd709cc7114904427223f758500a26ad0fa9c2814dd9e113aa4493fdf6",
+  "sha256_portable": "c63f6ee304f8bab4a230789cfb639c18cfabd0885f7a6df7d1b4e54e3323e62f",
+  "sha256_portable_win7": "2040d959cd612d90c6c569c4f64f05afb7d04f46b76dfbb6cb56684a7e9f8de4",
+  "release_notes_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/tag/v1.4.1"
 }

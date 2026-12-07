@@ -1,0 +1,7 @@
+# PrintFix Reset v1.4.1 — Manifesto Oficial SHA-256 (Pacotes de Clientes)
+# Gerado em: 2026-12-07
+
+16bd2752e67d0160fb56dc88a1b0939da5771dd9453e84e4ee26a4678d7c648a  Setup_PrintFix_Reset_v1.4.1.exe
+c63f6ee304f8bab4a230789cfb639c18cfabd0885f7a6df7d1b4e54e3323e62f  PrintFix-Reset.exe
+fd8dc2bd709cc7114904427223f758500a26ad0fa9c2814dd9e113aa4493fdf6  Setup_PrintFix_Reset_Win7_8_v1.4.1.exe
+2040d959cd612d90c6c569c4f64f05afb7d04f46b76dfbb6cb56684a7e9f8de4  PrintFix-Reset-Win7-8.exe
