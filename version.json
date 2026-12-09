@@ -1,49 +1,49 @@
 {
-  "version": "1.4.2",
-  "release_date": "2026-12-07",
-  "changelog": "v1.4.2 — Head ID Oficial de 10 Caracteres (EcoTank) na Tela, Histórico e Laudo A4:\n• [NOVO] Head ID Oficial de 10 Caracteres na Tela e no Laudo PDF A4: Decodificação exata dos 6 bytes EEPROM + dígito verificador mod 37 (idêntico ao WIC Reset / etiqueta física) para toda a família EcoTank 0x800 (L3110, L3150, L3210, L3250, L3260, L4150, L4260, L5190, L5290, L1110, L1250, M1120, M2140, M3170, XP-3150 e série ET).\n• [MELHORIA] Botão Copiar Head ID em 1 Clique + Registro no Histórico de Resets: Copie o Head ID direto da tela principal (Win 10/11 e Win 7/8.1). O Head ID e a telemetria de bancada agora ficam salvos em cada atendimento do Histórico, pesquisáveis pela barra de busca, exportados no CSV e impressos no Laudo A4 do histórico.\n• [MELHORIA] Auto-Updater com Velocidade (MB/s), ETA e Changelog Visual: Mantém o modal de atualização com cartões coloridos, velocidade em tempo real (MB/s), tempo restante estimado (ETA) e validação SHA-256 obrigatória.",
-  "changelog_en": "v1.4.2 — Official 10-Character EcoTank Head ID On-Screen, History & A4 Report:\n• [NEW] Official 10-Character Head ID On-Screen & A4 PDF Report: Exact 6-byte EEPROM decoding + mod-37 check digit (matching WIC Reset and the physical printhead sticker) for EcoTank 0x800 models (L3110–L3260, L4150–L4260, L5190–L5290, L1110–L1250, M1120–M3170, XP-3150, and ET series).\n• [IMPROVED] 1-Click Copy Head ID + Saved in Reset History & CSV: Copy the Head ID right from the dashboard (Win 10/11 & Win 7/8.1). Head ID and bench telemetry are now persisted per Reset History entry, searchable, exported in CSV, and included in History A4 PDF reports.\n• [IMPROVED] Auto-Updater with Live Speed (MB/s), ETA & Visual Changelog: Includes structured visual changelog cards, real-time download speed (MB/s), estimated time remaining (ETA), and mandatory SHA-256 verification.",
+  "version": "1.4.3",
+  "release_date": "2026-12-09",
+  "changelog": "v1.4.3 — Correção Definitiva de Relógio nas Licenças Pagas & Proteção Anti-CMOS:\n• [CORREÇÃO] Licenças Pagas Não Bloqueiam Mais por Ajuste de Relógio do Windows: Corrigida a trava de relógio excessivamente rígida (5 min) que bloqueava planos pagos (30/60/90/365 dias) quando o horário do PC sofria ajuste de NTP, fuso, bateria CMOS ou troca temporária de data na bancada. O contador continua monotônico e seguro contra fraudes.\n• [NOVO] Autocorreção Online (UTC) & Proteção Contra Salto CMOS para o Futuro: Em saltos anormais de data (ex.: bateria CMOS jogando o PC para outro ano ou relógio adiantado), o PrintFix confere a hora UTC real quando há internet — evitando queimar dias pagos e corrigindo automaticamente registros antigos de relógio adiantado.\n• [MELHORIA] Mensagens Claras de Relógio & Head ID Oficial de 10 Caracteres (EcoTank): Avisos claros quando o relógio do Windows estiver realmente fora de data (nunca mais exibindo vencimento falso em datas futuras), mantendo o Head ID oficial de 10 caracteres com botão Copiar e gravação no Histórico/CSV/Laudo A4.",
+  "changelog_en": "v1.4.3 — Paid License Clock Protection Fix & Anti-CMOS Future Jump Guard:\n• [FIX] Paid Licenses No Longer Lock on Windows Clock Adjustments: Fixed an overly strict 5-minute clock rollback lock that could temporarily block active paid plans (30/60/90/365 days) after NTP syncs, CMOS drift, or bench date changes, while keeping monotonic anti-tamper protection intact.\n• [NEW] Online UTC Self-Healing & Anti-CMOS Future Jump Protection: On abnormal date jumps (such as a dead CMOS battery jumping years ahead), PrintFix verifies real UTC time when online, protecting paid days and automatically healing previously skewed clock anchors.\n• [IMPROVED] Clear Clock Warnings & Official 10-Char EcoTank Head ID: Displays clear clock diagnostics instead of misleading future expiration dates, alongside the 10-character EcoTank Head ID with 1-click copy and History/CSV/A4 report persistence.",
   "highlights": [
     {
+      "badge": "fix",
+      "title": "Licenças Pagas Não Bloqueiam Mais por Ajuste de Relógio do Windows",
+      "desc": "Corrigida a trava de relógio excessivamente rígida (5 min) que bloqueava planos pagos (30/60/90/365 dias) quando o horário do PC sofria ajuste de NTP, fuso, bateria CMOS ou troca temporária de data na bancada. O contador continua monotônico e seguro contra fraudes."
+    },
+    {
       "badge": "new",
-      "title": "Head ID Oficial de 10 Caracteres na Tela e no Laudo PDF A4",
-      "desc": "Decodificação exata dos 6 bytes EEPROM + dígito verificador mod 37 (idêntico ao WIC Reset / etiqueta física) para toda a família EcoTank 0x800 (L3110, L3150, L3210, L3250, L3260, L4150, L4260, L5190, L5290, L1110, L1250, M1120, M2140, M3170, XP-3150 e série ET)."
+      "title": "Autocorreção Online (UTC) & Proteção Contra Salto CMOS para o Futuro",
+      "desc": "Em saltos anormais de data (ex.: bateria CMOS jogando o PC para outro ano ou relógio adiantado), o PrintFix confere a hora UTC real quando há internet — evitando queimar dias pagos e corrigindo automaticamente registros antigos de relógio adiantado."
     },
     {
       "badge": "improve",
-      "title": "Botão Copiar Head ID em 1 Clique + Registro no Histórico de Resets",
-      "desc": "Copie o Head ID direto da tela principal (Win 10/11 e Win 7/8.1). O Head ID e a telemetria de bancada agora ficam salvos em cada atendimento do Histórico, pesquisáveis pela barra de busca, exportados no CSV e impressos no Laudo A4 do histórico."
-    },
-    {
-      "badge": "improve",
-      "title": "Auto-Updater com Velocidade (MB/s), ETA e Changelog Visual",
-      "desc": "Mantém o modal de atualização com cartões coloridos, velocidade em tempo real (MB/s), tempo restante estimado (ETA) e validação SHA-256 obrigatória."
+      "title": "Mensagens Claras de Relógio & Head ID Oficial de 10 Caracteres (EcoTank)",
+      "desc": "Avisos claros quando o relógio do Windows estiver realmente fora de data (nunca mais exibindo vencimento falso em datas futuras), mantendo o Head ID oficial de 10 caracteres com botão Copiar e gravação no Histórico/CSV/Laudo A4."
     }
   ],
   "highlights_en": [
     {
+      "badge": "fix",
+      "title": "Paid Licenses No Longer Lock on Windows Clock Adjustments",
+      "desc": "Fixed an overly strict 5-minute clock rollback lock that could temporarily block active paid plans (30/60/90/365 days) after NTP syncs, CMOS drift, or bench date changes, while keeping monotonic anti-tamper protection intact."
+    },
+    {
       "badge": "new",
-      "title": "Official 10-Character Head ID On-Screen & A4 PDF Report",
-      "desc": "Exact 6-byte EEPROM decoding + mod-37 check digit (matching WIC Reset and the physical printhead sticker) for EcoTank 0x800 models (L3110–L3260, L4150–L4260, L5190–L5290, L1110–L1250, M1120–M3170, XP-3150, and ET series)."
+      "title": "Online UTC Self-Healing & Anti-CMOS Future Jump Protection",
+      "desc": "On abnormal date jumps (such as a dead CMOS battery jumping years ahead), PrintFix verifies real UTC time when online, protecting paid days and automatically healing previously skewed clock anchors."
     },
     {
       "badge": "improve",
-      "title": "1-Click Copy Head ID + Saved in Reset History & CSV",
-      "desc": "Copy the Head ID right from the dashboard (Win 10/11 & Win 7/8.1). Head ID and bench telemetry are now persisted per Reset History entry, searchable, exported in CSV, and included in History A4 PDF reports."
-    },
-    {
-      "badge": "improve",
-      "title": "Auto-Updater with Live Speed (MB/s), ETA & Visual Changelog",
-      "desc": "Includes structured visual changelog cards, real-time download speed (MB/s), estimated time remaining (ETA), and mandatory SHA-256 verification."
+      "title": "Clear Clock Warnings & Official 10-Char EcoTank Head ID",
+      "desc": "Displays clear clock diagnostics instead of misleading future expiration dates, alongside the 10-character EcoTank Head ID with 1-click copy and History/CSV/A4 report persistence."
     }
   ],
-  "download_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.2/Setup_PrintFix_Reset_v1.4.2.exe",
-  "download_url_win7": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.2/Setup_PrintFix_Reset_Win7_8_v1.4.2.exe",
-  "portable_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.2/PrintFix-Reset.exe",
-  "portable_url_win7": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.2/PrintFix-Reset-Win7-8.exe",
-  "sha256_setup": "9b7da83a7c6b21a055dd5ff0dc0ea775293dd70d3274be4bea06deffbcddc985",
-  "sha256_setup_win7": "dfb2d371a138e097a912c331702a47e0cbb78b91ccdd776410dab84a10642c80",
-  "sha256_portable": "1d3a9a7ceb664d84aa138229d2f0fa1f03a849b4e4951da5046b43869c389b32",
-  "sha256_portable_win7": "0cc17b3bf2b54a38ca92f1d9796a5ecb36ff9465f9e376ff859d862ed1e7499b",
-  "release_notes_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/tag/v1.4.2"
+  "download_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.3/Setup_PrintFix_Reset_v1.4.3.exe",
+  "download_url_win7": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.3/Setup_PrintFix_Reset_Win7_8_v1.4.3.exe",
+  "portable_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.3/PrintFix-Reset.exe",
+  "portable_url_win7": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.3/PrintFix-Reset-Win7-8.exe",
+  "sha256_setup": "07cc5bd14d84066d3946a3601e371a02b904ddecd63c0d78c7f11bb0de3887d8",
+  "sha256_setup_win7": "2f56cbb43236dfcf8f57b612a251f38f146cf124caa8199d20d895bad8ffdf81",
+  "sha256_portable": "b73ac8b6da06e70be1849d59b630f6ba51e4f8a2537a623dc481f6fdc964016e",
+  "sha256_portable_win7": "3ea4f3cb6839c859436687d830f46d3cf45b2a59f8101ec1e1abf475a2b65154",
+  "release_notes_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/tag/v1.4.3"
 }
