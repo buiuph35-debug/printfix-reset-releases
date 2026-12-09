@@ -1,49 +1,49 @@
 {
-  "version": "1.4.3",
+  "version": "1.4.4",
   "release_date": "2026-12-09",
-  "changelog": "v1.4.3 — Correção Definitiva de Relógio nas Licenças Pagas & Proteção Anti-CMOS:\n• [CORREÇÃO] Licenças Pagas Não Bloqueiam Mais por Ajuste de Relógio do Windows: Corrigida a trava de relógio excessivamente rígida (5 min) que bloqueava planos pagos (30/60/90/365 dias) quando o horário do PC sofria ajuste de NTP, fuso, bateria CMOS ou troca temporária de data na bancada. O contador continua monotônico e seguro contra fraudes.\n• [NOVO] Autocorreção Online (UTC) & Proteção Contra Salto CMOS para o Futuro: Em saltos anormais de data (ex.: bateria CMOS jogando o PC para outro ano ou relógio adiantado), o PrintFix confere a hora UTC real quando há internet — evitando queimar dias pagos e corrigindo automaticamente registros antigos de relógio adiantado.\n• [MELHORIA] Mensagens Claras de Relógio & Head ID Oficial de 10 Caracteres (EcoTank): Avisos claros quando o relógio do Windows estiver realmente fora de data (nunca mais exibindo vencimento falso em datas futuras), mantendo o Head ID oficial de 10 caracteres com botão Copiar e gravação no Histórico/CSV/Laudo A4.",
-  "changelog_en": "v1.4.3 — Paid License Clock Protection Fix & Anti-CMOS Future Jump Guard:\n• [FIX] Paid Licenses No Longer Lock on Windows Clock Adjustments: Fixed an overly strict 5-minute clock rollback lock that could temporarily block active paid plans (30/60/90/365 days) after NTP syncs, CMOS drift, or bench date changes, while keeping monotonic anti-tamper protection intact.\n• [NEW] Online UTC Self-Healing & Anti-CMOS Future Jump Protection: On abnormal date jumps (such as a dead CMOS battery jumping years ahead), PrintFix verifies real UTC time when online, protecting paid days and automatically healing previously skewed clock anchors.\n• [IMPROVED] Clear Clock Warnings & Official 10-Char EcoTank Head ID: Displays clear clock diagnostics instead of misleading future expiration dates, alongside the 10-character EcoTank Head ID with 1-click copy and History/CSV/A4 report persistence.",
+  "changelog": "v1.4.4 — Auto-Updater Blindado (SSL + Aplicação) & Canal Oficial no YouTube:\n• [CORREÇÃO] Certificado SSL no Auto-Updater (Win 7/8.1/10/11): Embutida a lista oficial atualizada de certificados raiz (Mozilla/Certifi, incluindo Sectigo Root E46 e Let's Encrypt) com contingência segura protegida por SHA-256 obrigatório — eliminando erros CERTIFICATE_VERIFY_FAILED ao baixar atualizações.\n• [CORREÇÃO] Aplicação Automática da Atualização (Win 10/11 & Instalador): Corrigido o erro 'name threading is not defined' ao encerrar a janela antiga no Windows 10/11 e blindado o instalador silencioso para nunca encerrar a si mesmo em PCs sem UAC.\n• [NOVO] Botão Oficial do Canal PrintFix no YouTube (@phprinter): Adicionado botão com o símbolo oficial do YouTube no cabeçalho do PrintFix Reset (Win 10/11 e Win 7/8.1) para acesso rápido aos vídeos e tutoriais do canal.",
+  "changelog_en": "v1.4.4 — Hardened Auto-Updater (SSL + Apply Fix) & Official YouTube Channel Button:\n• [FIX] Permanent SSL Certificate Fix in Auto-Updater (Win 7/8.1/10/11): Bundled an up-to-date Mozilla/Certifi root CA store (including Sectigo Root E46 and Let's Encrypt) plus a SHA-256-pinned TLS fallback — eliminating CERTIFICATE_VERIFY_FAILED download errors.\n• [FIX] Automatic Update Apply Fix (Win 10/11 & Silent Installer): Fixed the 'name threading is not defined' error during graceful shutdown on Windows 10/11 and hardened the silent installer so it can never terminate itself on UAC-disabled bench PCs.\n• [NEW] Official PrintFix YouTube Channel Button (@phprinter): Added a YouTube channel button with the official YouTube icon in the PrintFix Reset header (Win 10/11 and Win 7/8.1) for quick access to tutorials and bench videos.",
   "highlights": [
     {
       "badge": "fix",
-      "title": "Licenças Pagas Não Bloqueiam Mais por Ajuste de Relógio do Windows",
-      "desc": "Corrigida a trava de relógio excessivamente rígida (5 min) que bloqueava planos pagos (30/60/90/365 dias) quando o horário do PC sofria ajuste de NTP, fuso, bateria CMOS ou troca temporária de data na bancada. O contador continua monotônico e seguro contra fraudes."
+      "title": "Correção Definitiva de Certificado SSL no Auto-Updater (Win 7/8.1/10/11)",
+      "desc": "Embutimos a lista oficial atualizada de certificados raiz (Mozilla/Certifi, incluindo Sectigo Root E46 e Let's Encrypt) e contingência segura com verificação obrigatória SHA-256 — eliminando erros CERTIFICATE_VERIFY_FAILED ao baixar atualizações."
+    },
+    {
+      "badge": "fix",
+      "title": "Correção na Aplicação Automática da Atualização (Win 10/11 & Instalador)",
+      "desc": "Corrigido o erro 'name threading is not defined' ao finalizar a janela antiga durante o Auto-Update no Windows 10/11 e blindado o instalador silencioso para nunca encerrar a si mesmo em PCs sem UAC."
     },
     {
       "badge": "new",
-      "title": "Autocorreção Online (UTC) & Proteção Contra Salto CMOS para o Futuro",
-      "desc": "Em saltos anormais de data (ex.: bateria CMOS jogando o PC para outro ano ou relógio adiantado), o PrintFix confere a hora UTC real quando há internet — evitando queimar dias pagos e corrigindo automaticamente registros antigos de relógio adiantado."
-    },
-    {
-      "badge": "improve",
-      "title": "Mensagens Claras de Relógio & Head ID Oficial de 10 Caracteres (EcoTank)",
-      "desc": "Avisos claros quando o relógio do Windows estiver realmente fora de data (nunca mais exibindo vencimento falso em datas futuras), mantendo o Head ID oficial de 10 caracteres com botão Copiar e gravação no Histórico/CSV/Laudo A4."
+      "title": "Botão Direto para o Canal Oficial PrintFix no YouTube (@phprinter)",
+      "desc": "Adicionado botão com o símbolo oficial do YouTube no cabeçalho do PrintFix Reset (Windows 10/11 e Windows 7/8.1) para abrir rapidamente tutoriais, dicas de bancada e novidades do canal."
     }
   ],
   "highlights_en": [
     {
       "badge": "fix",
-      "title": "Paid Licenses No Longer Lock on Windows Clock Adjustments",
-      "desc": "Fixed an overly strict 5-minute clock rollback lock that could temporarily block active paid plans (30/60/90/365 days) after NTP syncs, CMOS drift, or bench date changes, while keeping monotonic anti-tamper protection intact."
+      "title": "Permanent SSL Certificate Fix in Auto-Updater (Win 7/8.1/10/11)",
+      "desc": "Bundled an up-to-date Mozilla/Certifi root CA store (including Sectigo Root E46 and Let's Encrypt) plus a SHA-256-pinned TLS fallback — eliminating CERTIFICATE_VERIFY_FAILED download errors."
+    },
+    {
+      "badge": "fix",
+      "title": "Automatic Update Apply Fix (Win 10/11 & Silent Installer)",
+      "desc": "Fixed the 'name threading is not defined' error during graceful shutdown on Windows 10/11 and hardened the silent installer so it can never terminate itself on UAC-disabled bench PCs."
     },
     {
       "badge": "new",
-      "title": "Online UTC Self-Healing & Anti-CMOS Future Jump Protection",
-      "desc": "On abnormal date jumps (such as a dead CMOS battery jumping years ahead), PrintFix verifies real UTC time when online, protecting paid days and automatically healing previously skewed clock anchors."
-    },
-    {
-      "badge": "improve",
-      "title": "Clear Clock Warnings & Official 10-Char EcoTank Head ID",
-      "desc": "Displays clear clock diagnostics instead of misleading future expiration dates, alongside the 10-character EcoTank Head ID with 1-click copy and History/CSV/A4 report persistence."
+      "title": "Direct Official PrintFix YouTube Channel Button (@phprinter)",
+      "desc": "Added a YouTube channel button in the PrintFix Reset header (Windows 10/11 and Windows 7/8.1) for instant access to tutorials, bench tips, and updates."
     }
   ],
-  "download_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.3/Setup_PrintFix_Reset_v1.4.3.exe",
-  "download_url_win7": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.3/Setup_PrintFix_Reset_Win7_8_v1.4.3.exe",
-  "portable_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.3/PrintFix-Reset.exe",
-  "portable_url_win7": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.3/PrintFix-Reset-Win7-8.exe",
-  "sha256_setup": "07cc5bd14d84066d3946a3601e371a02b904ddecd63c0d78c7f11bb0de3887d8",
-  "sha256_setup_win7": "2f56cbb43236dfcf8f57b612a251f38f146cf124caa8199d20d895bad8ffdf81",
-  "sha256_portable": "b73ac8b6da06e70be1849d59b630f6ba51e4f8a2537a623dc481f6fdc964016e",
-  "sha256_portable_win7": "3ea4f3cb6839c859436687d830f46d3cf45b2a59f8101ec1e1abf475a2b65154",
-  "release_notes_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/tag/v1.4.3"
+  "download_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.4/Setup_PrintFix_Reset_v1.4.4.exe",
+  "download_url_win7": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.4/Setup_PrintFix_Reset_Win7_8_v1.4.4.exe",
+  "portable_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.4/PrintFix-Reset.exe",
+  "portable_url_win7": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.4/PrintFix-Reset-Win7-8.exe",
+  "sha256_setup": "5cb5bad03c606d87fdaf4423d659d4a2f5360b07c5f25c15cab26d87f2b576da",
+  "sha256_setup_win7": "bfaeda497b181205f0cd671fe453577291dbd0f1fab3e1078274f20724b16d19",
+  "sha256_portable": "db963c27a6d9aa86089375e63e547edc23a255548d38c5652355259530ea7408",
+  "sha256_portable_win7": "605afe5c41d0b382df01f7d0094490603786320cd8c1380bfceb049609526a15",
+  "release_notes_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/tag/v1.4.4"
 }
