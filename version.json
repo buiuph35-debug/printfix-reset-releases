@@ -1,49 +1,49 @@
 {
-  "version": "1.4.4",
+  "version": "1.4.5",
   "release_date": "2026-12-09",
-  "changelog": "v1.4.4 — Auto-Updater Blindado (SSL + Aplicação) & Canal Oficial no YouTube:\n• [CORREÇÃO] Certificado SSL no Auto-Updater (Win 7/8.1/10/11): Embutida a lista oficial atualizada de certificados raiz (Mozilla/Certifi, incluindo Sectigo Root E46 e Let's Encrypt) com contingência segura protegida por SHA-256 obrigatório — eliminando erros CERTIFICATE_VERIFY_FAILED ao baixar atualizações.\n• [CORREÇÃO] Aplicação Automática da Atualização (Win 10/11 & Instalador): Corrigido o erro 'name threading is not defined' ao encerrar a janela antiga no Windows 10/11 e blindado o instalador silencioso para nunca encerrar a si mesmo em PCs sem UAC.\n• [NOVO] Botão Oficial do Canal PrintFix no YouTube (@phprinter): Adicionado botão com o símbolo oficial do YouTube no cabeçalho do PrintFix Reset (Win 10/11 e Win 7/8.1) para acesso rápido aos vídeos e tutoriais do canal.",
-  "changelog_en": "v1.4.4 — Hardened Auto-Updater (SSL + Apply Fix) & Official YouTube Channel Button:\n• [FIX] Permanent SSL Certificate Fix in Auto-Updater (Win 7/8.1/10/11): Bundled an up-to-date Mozilla/Certifi root CA store (including Sectigo Root E46 and Let's Encrypt) plus a SHA-256-pinned TLS fallback — eliminating CERTIFICATE_VERIFY_FAILED download errors.\n• [FIX] Automatic Update Apply Fix (Win 10/11 & Silent Installer): Fixed the 'name threading is not defined' error during graceful shutdown on Windows 10/11 and hardened the silent installer so it can never terminate itself on UAC-disabled bench PCs.\n• [NEW] Official PrintFix YouTube Channel Button (@phprinter): Added a YouTube channel button with the official YouTube icon in the PrintFix Reset header (Win 10/11 and Win 7/8.1) for quick access to tutorials and bench videos.",
+  "changelog": "v1.4.5 — Blindagem Anti-Folhas em Branco & Auto-Updater Blindado:\n• [CORREÇÃO] Blindagem Total Contra Folhas em Branco / Caracteres Durante Impressão: Corrigida a detecção de filas ativas no Spooler do Windows (64-bit WinSpool, suporte a testes contínuos longos >10 min, filas duplicadas 'Copiar 1', isolamento por modelo com 2+ impressoras na bancada e folga de 25s para esvaziar a memória interna). Nunca mais injeta D4 no meio de uma impressão — nem ao abrir, nem clicando em Atualizar.\n• [CORREÇÃO] Auto-Updater Blindado (SSL + Aplicação Automática): Certificados raiz Mozilla/Certifi embutidos (Sectigo Root E46 + Let's Encrypt), contingência segura protegida por SHA-256 obrigatório e correção definitiva do fechamento/instalador silencioso no Win 10/11 e Win 7/8.1.\n• [NOVO] Botão Oficial do Canal PrintFix no YouTube (@phprinter): Botão com o símbolo oficial do YouTube no cabeçalho do PrintFix Reset (Win 10/11 e Win 7/8.1) para acesso rápido aos vídeos e tutoriais do canal.",
+  "changelog_en": "v1.4.5 — Anti-Blank-Page Print Protection Shield & Hardened Auto-Updater:\n• [FIX] Full Protection Against Blank/Garbled Pages While Printing: Fixed Windows Spooler active-job detection (64-bit WinSpool argtypes, long bench tests >10 min, duplicate queues, per-printer isolation with 2+ printers, and a 25s post-print RAM drain cooldown). PrintFix never injects D4 packets into an active print stream.\n• [FIX] Hardened Auto-Updater (Bundled SSL Roots + Automatic Apply Fix): Bundled Mozilla/Certifi root CA store, SHA-256-pinned TLS fallback, and graceful-close/silent-installer fix for Win 10/11 and Win 7/8.1.\n• [NEW] Official PrintFix YouTube Channel Button (@phprinter): Official YouTube channel button in the PrintFix Reset header (Win 10/11 and Win 7/8.1).",
   "highlights": [
     {
       "badge": "fix",
-      "title": "Correção Definitiva de Certificado SSL no Auto-Updater (Win 7/8.1/10/11)",
-      "desc": "Embutimos a lista oficial atualizada de certificados raiz (Mozilla/Certifi, incluindo Sectigo Root E46 e Let's Encrypt) e contingência segura com verificação obrigatória SHA-256 — eliminando erros CERTIFICATE_VERIFY_FAILED ao baixar atualizações."
+      "title": "Blindagem Total Contra Folhas em Branco / Caracteres ao Abrir Durante Impressão",
+      "desc": "Corrigida a detecção de filas ativas no Spooler do Windows (64-bit WinSpool, suporte a testes longos >10 min, filas duplicadas 'Copiar 1', isolamento por modelo com 2+ impressoras e folga de 25s para esvaziar a memória da impressora). Nunca mais injeta handshake D4 no meio de uma impressão — nem ao abrir, nem clicando em Atualizar."
     },
     {
       "badge": "fix",
-      "title": "Correção na Aplicação Automática da Atualização (Win 10/11 & Instalador)",
-      "desc": "Corrigido o erro 'name threading is not defined' ao finalizar a janela antiga durante o Auto-Update no Windows 10/11 e blindado o instalador silencioso para nunca encerrar a si mesmo em PCs sem UAC."
+      "title": "Auto-Updater Blindado (Certificados SSL Embutidos + Aplicação Automática)",
+      "desc": "Mantém a lista oficial atualizada de certificados raiz (Mozilla/Certifi, incluindo Sectigo Root E46 e Let's Encrypt), contingência segura com SHA-256 obrigatório e correção definitiva do fechamento/instalador silencioso no Windows 10/11 e 7/8.1."
     },
     {
       "badge": "new",
       "title": "Botão Direto para o Canal Oficial PrintFix no YouTube (@phprinter)",
-      "desc": "Adicionado botão com o símbolo oficial do YouTube no cabeçalho do PrintFix Reset (Windows 10/11 e Windows 7/8.1) para abrir rapidamente tutoriais, dicas de bancada e novidades do canal."
+      "desc": "Botão com o símbolo oficial do YouTube no cabeçalho do PrintFix Reset (Windows 10/11 e Windows 7/8.1) abrindo rapidamente os tutoriais e vídeos do canal."
     }
   ],
   "highlights_en": [
     {
       "badge": "fix",
-      "title": "Permanent SSL Certificate Fix in Auto-Updater (Win 7/8.1/10/11)",
-      "desc": "Bundled an up-to-date Mozilla/Certifi root CA store (including Sectigo Root E46 and Let's Encrypt) plus a SHA-256-pinned TLS fallback — eliminating CERTIFICATE_VERIFY_FAILED download errors."
+      "title": "Full Protection Against Blank/Garbled Pages While Printing",
+      "desc": "Fixed Windows Spooler active-job detection (64-bit WinSpool argtypes, long bench tests >10 min, duplicate queues, per-printer isolation with 2+ printers, and a 25s post-print RAM drain cooldown). PrintFix never injects D4 packets into an active print stream."
     },
     {
       "badge": "fix",
-      "title": "Automatic Update Apply Fix (Win 10/11 & Silent Installer)",
-      "desc": "Fixed the 'name threading is not defined' error during graceful shutdown on Windows 10/11 and hardened the silent installer so it can never terminate itself on UAC-disabled bench PCs."
+      "title": "Hardened Auto-Updater (Bundled SSL Roots + Automatic Apply Fix)",
+      "desc": "Includes the bundled Mozilla/Certifi root CA store, SHA-256-pinned TLS fallback, and the graceful-close/silent-installer fix for Windows 10/11 and 7/8.1."
     },
     {
       "badge": "new",
       "title": "Direct Official PrintFix YouTube Channel Button (@phprinter)",
-      "desc": "Added a YouTube channel button in the PrintFix Reset header (Windows 10/11 and Windows 7/8.1) for instant access to tutorials, bench tips, and updates."
+      "desc": "Official YouTube channel button in the PrintFix Reset header (Windows 10/11 and Windows 7/8.1) for instant access to tutorials and videos."
     }
   ],
-  "download_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.4/Setup_PrintFix_Reset_v1.4.4.exe",
-  "download_url_win7": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.4/Setup_PrintFix_Reset_Win7_8_v1.4.4.exe",
-  "portable_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.4/PrintFix-Reset.exe",
-  "portable_url_win7": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.4/PrintFix-Reset-Win7-8.exe",
-  "sha256_setup": "5cb5bad03c606d87fdaf4423d659d4a2f5360b07c5f25c15cab26d87f2b576da",
-  "sha256_setup_win7": "bfaeda497b181205f0cd671fe453577291dbd0f1fab3e1078274f20724b16d19",
-  "sha256_portable": "db963c27a6d9aa86089375e63e547edc23a255548d38c5652355259530ea7408",
-  "sha256_portable_win7": "605afe5c41d0b382df01f7d0094490603786320cd8c1380bfceb049609526a15",
-  "release_notes_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/tag/v1.4.4"
+  "download_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.5/Setup_PrintFix_Reset_v1.4.5.exe",
+  "download_url_win7": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.5/Setup_PrintFix_Reset_Win7_8_v1.4.5.exe",
+  "portable_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.5/PrintFix-Reset.exe",
+  "portable_url_win7": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.5/PrintFix-Reset-Win7-8.exe",
+  "sha256_setup": "3d3f809be0ae0321e04950377159eedca3c128a1036e658f46ca2ea7349ea0f6",
+  "sha256_setup_win7": "32138f130764c3b8dfff7981e65586c90cce32fde2e521e863b064fc7654b484",
+  "sha256_portable": "0cb08ad8371db66f43e37ffaf4ae7f25e8cda8cd0d2cde76d9407b8418f1cf48",
+  "sha256_portable_win7": "ac2ba99315acda10f01c6195080cffee93f7cd9c58a4f9b5a6f945a17027b7ee",
+  "release_notes_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/tag/v1.4.5"
 }
