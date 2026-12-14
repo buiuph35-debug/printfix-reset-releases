@@ -41,8 +41,8 @@
   "download_url_win7": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.7/Setup_PrintFix_Reset_Win7_8_v1.4.7.exe",
   "portable_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.7/PrintFix-Reset.exe",
   "portable_url_win7": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.7/PrintFix-Reset-Win7-8.exe",
-  "sha256_setup": "3d15cec17dc69a623bbb6674f335b3dcfa443da44b34f6183de31f9e49b0e4bf",
-  "sha256_setup_win7": "01472f5dc5790d5e33cee117fd3a10cbeec76e8c753d300fb4097f4b9d7c578b",
+  "sha256_setup": "1f9f4bbc63f5e6aaf8634a49bcd0e1f98103cbad90f5dd22031e29d662c9587a",
+  "sha256_setup_win7": "96cd4cc3e1941f573e42db7b7bb24ba54bb304fc6a5a42fb27e314316cdbb9af",
   "sha256_portable": "f3c96247ec2cf715eb79dcfaaa28579dd7e63397b3e6368e0184666965f3724b",
   "sha256_portable_win7": "b3bbe17c1e2c7e9d3be2f7bf22a1f356e3f2d2889d5599ee2f3ef213564cb936",
   "release_notes_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/tag/v1.4.7"
