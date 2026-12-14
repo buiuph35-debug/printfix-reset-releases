@@ -1,0 +1,89 @@
+================================================================================
+CONTRATO DE LICENÇA DE USO DE SOFTWARE COMERCIAL (EULA) — PRINTFIX RESET
+================================================================================
+PrintFix Reset — Central de Resets, Almofadas & Manutenção (Epson & Canon)
+Copyright © 2026 PrintFix — Paulo Henrique (PH).
+Todos os direitos reservados (All Rights Reserved).
+
+Leia atentamente os termos abaixo antes de instalar ou utilizar o PrintFix Reset.
+Ao instalar, abrir ou ativar uma chave de licença deste programa, você concorda
+integralmente com as condições deste Contrato.
+
+--------------------------------------------------------------------------------
+1. PROPRIEDADE INTELECTUAL E LICENCIAMENTO
+--------------------------------------------------------------------------------
+O software PrintFix Reset, incluindo código-fonte, binários, interface visual,
+banco de modelos/códigos de erro e documentação integrada, é um produto comercial
+proprietário de autoria exclusiva de Paulo Henrique (PrintFix). Este software NÃO
+é de código aberto (open-source) e NÃO é de distribuição gratuita livre.
+
+--------------------------------------------------------------------------------
+2. MODALIDADES DE LICENÇA E VÍNCULO POR COMPUTADOR (HARDWARE ID)
+--------------------------------------------------------------------------------
+- Avaliação Gratuita (Trial de 7 dias): Uso temporário apenas para testes na
+  bancada durante 7 (sete) dias corridos a partir da primeira execução.
+- Planos Comerciais por Prazo (30, 60, 90 ou 365 dias): Pagamento único pelo
+  período contratado (sem cobrança recorrente automática). Após o vencimento,
+  as funções de gravação ficam bloqueadas até a renovação.
+- Plano Comercial Vitalício (PRO): Direito de uso contínuo nesta máquina enquanto
+  o mesmo Hardware ID estiver ativo.
+- Cada chave de ativação é pessoal, intransferível e vinculada criptograficamente
+  ao Hardware ID de 1 (um) único computador. Formatação simples ou troca de peças
+  críticas (placa-mãe/disco) pode gerar novo Hardware ID, devendo o titular
+  solicitar avaliação de suporte pelo canal oficial.
+
+--------------------------------------------------------------------------------
+3. RESTRIÇÕES DE USO
+--------------------------------------------------------------------------------
+É expressamente proibido ao usuário ou a terceiros:
+a) Copiar, alugar, sublicenciar, revender chaves ou redistribuir o software sem
+   autorização prévia e expressa do autor;
+b) Compartilhar chaves privadas, arquivos license.lic ou tentar utilizar a mesma
+   ativação em mais de um computador simultaneamente;
+c) Realizar engenharia reversa, descompilação, desmontagem, modificação dos
+   executáveis/scripts ou adulteração do relógio/licenciamento para burlar travas
+   comerciais.
+
+--------------------------------------------------------------------------------
+4. RESPONSABILIDADE TÉCNICA NA BANCADA (ALMOFADAS, EEPROM E HARDWARE)
+--------------------------------------------------------------------------------
+O PrintFix Reset executa comandos diretos USB para diagnóstico, leitura/gravação
+de contadores de almofadas na EEPROM, limpeza de cabeçote e emissão de laudos.
+O usuário declara ciência de que:
+- O reset lógico na memória EEPROM NÃO limpa fisicamente a tinta acumulada nas
+  almofadas de feltro. A higienização, troca física das esponjas ou instalação
+  de dispenser/dreno externo é de responsabilidade exclusiva do técnico/usuário,
+  visando evitar transbordamentos de tinta na bancada ou no equipamento.
+- O software gera backups automáticos antes de gravações na EEPROM; ainda assim,
+  é obrigatório utilizar cabo USB confiável, confirmar o modelo conectado e NÃO
+  desligar a impressora ou remover o cabo durante gravações de memória ou ciclos
+  de serviço.
+
+--------------------------------------------------------------------------------
+5. ISENÇÃO DE GARANTIAS E MARCAS DE TERCEIROS
+--------------------------------------------------------------------------------
+O software é fornecido "NO ESTADO EM QUE SE ENCONTRA" (AS IS) para suporte aos
+modelos listados no catálogo nativo do aplicativo. Epson, EcoTank, Canon e
+MegaTank são marcas registradas de seus respectivos proprietários; o PrintFix
+Reset é uma ferramenta independente de assistência técnica, sem vínculo oficial
+com os fabricantes. O autor não se responsabiliza por danos físicos preexistentes
+em cabeçotes, placas lógicas, motores ou falhas elétricas ocorridas na bancada.
+
+--------------------------------------------------------------------------------
+6. ATUALIZAÇÕES E SUPORTE OFICIAL
+--------------------------------------------------------------------------------
+Atualizações de compatibilidade e correções são disponibilizadas pelo canal
+oficial do projeto. Dúvidas, renovações e suporte técnico são atendidos pelo
+WhatsApp oficial informado dentro da tela de Licença do aplicativo e pelo canal
+oficial no YouTube: https://www.youtube.com/@printfixproreset
+
+--------------------------------------------------------------------------------
+7. LEGISLAÇÃO APLICÁVEL
+--------------------------------------------------------------------------------
+Este Contrato é regido pelas leis da República Federativa do Brasil, em especial
+pela Lei nº 9.609/1998 (Lei de Software) e pela Lei nº 9.610/1998 (Direitos
+Autorais).
+
+================================================================================
+Copyright © 2026 PrintFix — Paulo Henrique. Todos os direitos reservados.
+================================================================================
