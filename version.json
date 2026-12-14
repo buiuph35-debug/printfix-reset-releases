@@ -1,49 +1,49 @@
 {
-  "version": "1.4.6",
+  "version": "1.4.7",
   "release_date": "2026-12-14",
-  "changelog": "v1.4.6 — Canal Oficial PrintFix Reset no YouTube (@printfixproreset):\n• [MELHORIA] Canal Oficial PrintFix Reset no YouTube (@printfixproreset): Link do botão oficial do YouTube no cabeçalho atualizado para https://www.youtube.com/@printfixproreset (Win 10/11 e Win 7/8.1).\n• [CORREÇÃO] Blindagem Anti-Folhas em Branco Durante Testes de Impressão: Mantém toda a proteção no Spooler do Windows (64-bit WinSpool, testes >10 min, isolamento com 2+ impressoras e cooldown de 25s).\n• [CORREÇÃO] Auto-Updater Blindado (SSL + Aplicação Automática): Certificados raiz Mozilla/Certifi embutidos (Sectigo Root E46 + Let's Encrypt), contingência segura protegida por SHA-256 obrigatório e instalador silencioso seguro.",
-  "changelog_en": "v1.4.6 — Official PrintFix Reset YouTube Channel (@printfixproreset):\n• [IMPROVED] Official PrintFix Reset YouTube Channel (@printfixproreset): Updated the header YouTube button URL to https://www.youtube.com/@printfixproreset (Win 10/11 and Win 7/8.1).\n• [FIX] Anti-Blank-Page Print Protection Shield: Preserves full Windows Spooler protection (64-bit WinSpool, long bench tests >10 min, multi-printer isolation, and 25s post-print cooldown).\n• [FIX] Hardened Auto-Updater (Bundled SSL Roots + Automatic Apply Fix): Bundled Mozilla/Certifi root CA store, SHA-256-pinned TLS fallback, and silent installer/close fixes.",
+  "changelog": "v1.4.7 — Histórico Reformulado, Lembrete de Renovação & Guias com @printfixproreset:\n• [MELHORIA] Histórico de Resets Reformulado: Painel de 4 indicadores (Total, Este Mês, Epson/Canon, Backups/Restaurados), coluna Ações 100% visível sem corte horizontal, formatação limpa de backups EEPROM, indicador visual de uso e botão rápido para adicionar Cliente/O.S.\n• [NOVO] Lembrete Inteligente de Renovação (7 dias): Aviso discreto no topo e destaque âmbar na pílula de licença nos últimos 7 dias dos planos temporários (30/60/90/365 dias), com renovação em 1 clique no WhatsApp (ID e vencimento já preenchidos). Não aparece em Trial, Vitalício ou Master.\n• [MELHORIA] Canal @printfixproreset nos Guias e Códigos de Erro: Atalhos diretos para tutoriais em vídeo do canal oficial integrados nas abas de Desareamento, Desmontagem e Códigos de Erro (Win 10/11 e Win 7/8.1).",
+  "changelog_en": "v1.4.7 — Redesigned Reset History, 7-Day Renewal Reminder & Guides with @printfixproreset:\n• [IMPROVED] Redesigned Reset History Page: 4-KPI summary bar (Total, This Month, Epson/Canon, Backups/Restored), fixed horizontal clipping so the Actions column is always visible, clean EEPROM backup badge, usage progress bar, and quick Add Client/W.O. button.\n• [NEW] Smart 7-Day License Renewal Reminder: Non-intrusive top reminder bar and amber license pill highlight during the final 7 days of timed paid plans (30/60/90/365 days), with 1-click WhatsApp renewal pre-filled with Hardware ID and expiry. Hidden on Trial, Lifetime, and Master.\n• [IMPROVED] @printfixproreset Integrated in Guides & Error Codes: Direct video tutorial shortcuts to the official @printfixproreset YouTube channel inside Air Bleeding, Disassembly, and Error Codes tabs (Win 10/11 and Win 7/8.1).",
   "highlights": [
     {
       "badge": "improve",
-      "title": "Canal Oficial PrintFix Reset no YouTube (@printfixproreset)",
-      "desc": "Link do botão oficial do YouTube no cabeçalho atualizado para https://www.youtube.com/@printfixproreset (Windows 10/11 e Windows 7/8.1) para acesso direto aos vídeos e tutoriais do canal."
+      "title": "Histórico de Resets Reformulado",
+      "desc": "Painel de indicadores (Total, Este Mês, Epson/Canon, Restaurados), coluna Ações 100% visível sem corte horizontal, formatação limpa de backups EEPROM, indicador visual de uso e botão rápido para adicionar Cliente/O.S."
     },
     {
-      "badge": "fix",
-      "title": "Blindagem Anti-Folhas em Branco Durante Testes de Impressão",
-      "desc": "Mantém a proteção completa no Spooler do Windows (WinSpool 64-bit, suporte a testes contínuos >10 min, isolamento com 2+ impressoras na bancada e cooldown de 25s para esvaziar a memória da impressora)."
+      "badge": "new",
+      "title": "Lembrete Inteligente de Renovação (7 dias)",
+      "desc": "Aviso discreto no topo e destaque âmbar na pílula de licença nos últimos 7 dias dos planos temporários (30/60/90/365 dias), com botão de renovação em 1 clique no WhatsApp (ID e vencimento já preenchidos). Não aparece em Trial, Vitalício ou Master."
     },
     {
-      "badge": "fix",
-      "title": "Auto-Updater Blindado (SSL Embutido + Aplicação Automática)",
-      "desc": "Mantém a lista oficial de certificados raiz Mozilla/Certifi embutida, contingência segura com SHA-256 obrigatório e aplicação silenciosa corrigida no Windows 10/11 e 7/8.1."
+      "badge": "improve",
+      "title": "Canal @printfixproreset nos Guias e Códigos de Erro",
+      "desc": "Atalhos diretos para tutoriais em vídeo do canal oficial integrados nas abas de Desareamento, Desmontagem e Códigos de Erro (Windows 10/11 e Windows 7/8.1)."
     }
   ],
   "highlights_en": [
     {
       "badge": "improve",
-      "title": "Official PrintFix Reset YouTube Channel (@printfixproreset)",
-      "desc": "Updated the header YouTube button URL to https://www.youtube.com/@printfixproreset (Windows 10/11 and Windows 7/8.1) for instant access to official channel videos and tutorials."
+      "title": "Redesigned Reset History Page",
+      "desc": "Added summary KPIs (Total, This Month, Epson/Canon, Restored), fixed horizontal clipping so the Actions column is always visible, clean EEPROM backup formatting, usage progress bar, and quick Add Client/W.O. action."
     },
     {
-      "badge": "fix",
-      "title": "Anti-Blank-Page Print Protection Shield",
-      "desc": "Preserves full Windows Spooler active-job protection (64-bit WinSpool, long bench tests >10 min, multi-printer isolation, and 25s post-print RAM drain cooldown)."
+      "badge": "new",
+      "title": "Smart 7-Day License Renewal Reminder",
+      "desc": "Non-intrusive top reminder bar and amber license pill highlight during the final 7 days of timed paid plans (30/60/90/365 days), with 1-click WhatsApp renewal pre-filled with Hardware ID and expiry. Hidden on Trial, Lifetime, and Master."
     },
     {
-      "badge": "fix",
-      "title": "Hardened Auto-Updater (Bundled SSL Roots + Automatic Apply Fix)",
-      "desc": "Includes the bundled Mozilla/Certifi root CA store, SHA-256-pinned TLS fallback, and silent installer/close fixes for Windows 10/11 and 7/8.1."
+      "badge": "improve",
+      "title": "@printfixproreset Integrated in Guides & Error Codes",
+      "desc": "Direct video tutorial shortcuts to the official @printfixproreset YouTube channel inside Air Bleeding, Disassembly, and Error Codes tabs (Windows 10/11 and Windows 7/8.1)."
     }
   ],
-  "download_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.6/Setup_PrintFix_Reset_v1.4.6.exe",
-  "download_url_win7": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.6/Setup_PrintFix_Reset_Win7_8_v1.4.6.exe",
-  "portable_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.6/PrintFix-Reset.exe",
-  "portable_url_win7": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.6/PrintFix-Reset-Win7-8.exe",
-  "sha256_setup": "f5832dc9f4a6313d189f8214710cec0b5150a75a647801f388753dae31179a32",
-  "sha256_setup_win7": "dc8f3b7b6648e66fcfe2162ee17d81b4cf02151da1ebcb52fc7e10af12ddfeb9",
-  "sha256_portable": "1caf16340e17d0876932d7bbdb2c1360bb6acc7881a28812eca480048276c9b8",
-  "sha256_portable_win7": "b9efe3deb6a09b3464617d5f5159e652fb2027b117242898affd8ae84dbd07af",
-  "release_notes_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/tag/v1.4.6"
+  "download_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.7/Setup_PrintFix_Reset_v1.4.7.exe",
+  "download_url_win7": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.7/Setup_PrintFix_Reset_Win7_8_v1.4.7.exe",
+  "portable_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.7/PrintFix-Reset.exe",
+  "portable_url_win7": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.7/PrintFix-Reset-Win7-8.exe",
+  "sha256_setup": "3d15cec17dc69a623bbb6674f335b3dcfa443da44b34f6183de31f9e49b0e4bf",
+  "sha256_setup_win7": "01472f5dc5790d5e33cee117fd3a10cbeec76e8c753d300fb4097f4b9d7c578b",
+  "sha256_portable": "f3c96247ec2cf715eb79dcfaaa28579dd7e63397b3e6368e0184666965f3724b",
+  "sha256_portable_win7": "b3bbe17c1e2c7e9d3be2f7bf22a1f356e3f2d2889d5599ee2f3ef213564cb936",
+  "release_notes_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/tag/v1.4.7"
 }
