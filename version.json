@@ -1,49 +1,49 @@
 {
-  "version": "1.4.8",
+  "version": "1.4.9",
   "release_date": "2026-12-15",
-  "changelog": "v1.4.8 — Alerta Preventivo na Limpeza (95%/80%), Fim de Falsa Ocupação & Melhoria L355/L365/L375:\n• [NOVO] Aviso Preventivo de Almofada Antes de Limpar (95% / 80%): Alerta imediato antes de enviar Limpeza de Cabeçote (≥95%) ou Eliminação/Carga Inicial (≥80%), evitando bloqueios silenciosos do firmware Epson e orientando a zerar a almofada antes.\n• [CORREÇÃO] Verificação Real Pós-Envio — Fim do Falso 'Em Limpeza / Ocupada': O programa agora confirma se a impressora realmente iniciou o ciclo. Se ela recusar o comando e continuar Pronta/Erro, limpa a trava imediatamente em vez de ficar presa; clicar em Atualizar também libera a barra na hora.\n• [MELHORIA] Protocolo Aprimorado para Família Clássica (L355, L365, L375, L395): Prioriza o comando de serviço de fábrica ESC | quando a chave do modelo está disponível, com fallback automático via Spooler RAW para evitar desincronização D4.",
-  "changelog_en": "v1.4.8 — Pre-Cleaning Waste Pad Guard (95%/80%), No False Busy Lock & L355/L365/L375 Protocol Fix:\n• [NEW] Pre-Cleaning Waste Pad Alert (95% / 80%): Immediate confirmation alert before Head Cleaning (≥95%) or Power Flush / Initial Ink Charge (≥80%), preventing silent Epson firmware blocks and recommending a pad reset first.\n• [FIX] Live Post-Send Verification — No More Stuck 'Cleaning / Busy': PrintFix now probes real printer status after sending cleaning commands. If refused or idle, the busy lock clears immediately instead of staying stuck; clicking Refresh also clears stale busy locks.\n• [IMPROVED] Improved Cleaning Protocol for Classic Series (L355, L365, L375, L395): Prioritizes factory ESC | service commands when the model key is present, with automatic Windows Spooler RAW fallback to prevent D4 channel desync.",
+  "changelog": "v1.4.9 — Carga Inicial D4 (L5190/EcoTank), Filtro FAX/IEEE-1284 & Alerta Microsoft IPP:\n• [NOVO] Carga Inicial de Tinta via Canal D4 (L5190 e Linha Nova): Envia a Carga Inicial (0x0A) diretamente pelo canal D4 EPSON-CTRL (||) com confirmação da placa, tentando ESC | e Power Clean automático caso o modelo ignore um dos protocolos, sem confundir portas FAX.\n• [CORREÇÃO] Filtro Automático de Portas FAX & Nome Real IEEE-1284 (L5190): Ignora interfaces FAX (MI_03 / FAXoutService) na leitura USB e no Spooler Windows, identifica o modelo exato via descriptor IEEE-1284 e atualiza a chave nativa da L5190 ([151, 7]).\n• [MELHORIA] Aviso Inteligente de Driver Genérico 'Microsoft IPP Class Driver': Quando o Windows associa a impressora ao Microsoft IPP Class Driver (que bloqueia a leitura USB), o PrintFix avisa exatamente qual fila e driver trocar em vez de mostrar 'Ocupada'.",
+  "changelog_en": "v1.4.9 — D4 Initial Ink Charge (L5190/EcoTank), FAX/IEEE-1284 Filter & Microsoft IPP Alert:\n• [NEW] Initial Ink Charge over D4 EPSON-CTRL (L5190 & Modern EcoTank): Sends Service Ink Charge (0x0A) over D4 EPSON-CTRL (||) with board confirmation, cascading to ESC | and Power Clean fallback cleanly without hitting FAX ports.\n• [FIX] Automatic FAX Port Filter & Real IEEE-1284 Device Naming (L5190): Filters out FAX USBPRINT/Spooler interfaces, resolves true model names from IEEE-1284 IDs, and adds native L5190 key [151, 7].\n• [IMPROVED] Smart Detection of Generic 'Microsoft IPP Class Driver': When Windows binds a printer to Microsoft IPP Class Driver (which blocks USB D4 replies), PrintFix reports the exact queue and fix instead of generic busy status.",
   "highlights": [
     {
       "badge": "new",
-      "title": "Aviso Preventivo de Almofada Antes de Limpar (95% / 80%)",
-      "desc": "Alerta imediato antes de enviar Limpeza de Cabeçote (≥95%) ou Eliminação/Carga Inicial (≥80%), evitando bloqueios silenciosos do firmware Epson e orientando a zerar a almofada antes."
+      "title": "Carga Inicial de Tinta via Canal D4 (L5190 e Linha Nova)",
+      "desc": "Envia a Carga Inicial (0x0A) diretamente pelo canal D4 EPSON-CTRL (||) com confirmação da placa, tentando ESC | e Power Clean automático caso o modelo ignore um dos protocolos, sem confundir portas FAX."
     },
     {
       "badge": "fix",
-      "title": "Verificação Real Pós-Envio — Fim do Falso 'Em Limpeza / Ocupada'",
-      "desc": "O programa agora confirma se a impressora realmente iniciou o ciclo. Se ela recusar o comando e continuar Pronta/Erro, limpa a trava imediatamente em vez de ficar presa; clicar em Atualizar também libera a barra na hora."
+      "title": "Filtro Automático de Portas FAX & Nome Real IEEE-1284 (L5190)",
+      "desc": "Ignora interfaces FAX (MI_03 / FAXoutService) na leitura USB e no Spooler Windows, identifica o modelo exato via descriptor IEEE-1284 e atualiza a chave nativa da L5190 ([151, 7])."
     },
     {
       "badge": "improve",
-      "title": "Protocolo Aprimorado para Família Clássica (L355, L365, L375, L395)",
-      "desc": "Prioriza o comando de serviço de fábrica ESC | quando a chave do modelo está disponível, com fallback automático via Spooler RAW para evitar desincronização D4."
+      "title": "Aviso Inteligente de Driver Genérico 'Microsoft IPP Class Driver'",
+      "desc": "Quando o Windows associa a impressora ao Microsoft IPP Class Driver (que bloqueia a leitura USB), o PrintFix avisa exatamente qual fila e driver trocar em vez de mostrar 'Ocupada'."
     }
   ],
   "highlights_en": [
     {
       "badge": "new",
-      "title": "Pre-Cleaning Waste Pad Alert (95% / 80%)",
-      "desc": "Immediate confirmation alert before Head Cleaning (≥95%) or Power Flush / Initial Ink Charge (≥80%), preventing silent Epson firmware blocks and recommending a pad reset first."
+      "title": "Initial Ink Charge over D4 EPSON-CTRL (L5190 & Modern EcoTank)",
+      "desc": "Sends Service Ink Charge (0x0A) over D4 EPSON-CTRL (||) with board confirmation, cascading to ESC | and Power Clean fallback cleanly without hitting FAX ports."
     },
     {
       "badge": "fix",
-      "title": "Live Post-Send Verification — No More Stuck 'Cleaning / Busy'",
-      "desc": "PrintFix now probes real printer status after sending cleaning commands. If refused or idle, the busy lock clears immediately instead of staying stuck; clicking Refresh also clears stale busy locks."
+      "title": "Automatic FAX Port Filter & Real IEEE-1284 Device Naming (L5190)",
+      "desc": "Filters out FAX USBPRINT/Spooler interfaces, resolves true model names from IEEE-1284 IDs, and adds native L5190 key [151, 7]."
     },
     {
       "badge": "improve",
-      "title": "Improved Cleaning Protocol for Classic Series (L355, L365, L375, L395)",
-      "desc": "Prioritizes factory ESC | service commands when the model key is present, with automatic Windows Spooler RAW fallback to prevent D4 channel desync."
+      "title": "Smart Detection of Generic 'Microsoft IPP Class Driver'",
+      "desc": "When Windows binds a printer to Microsoft IPP Class Driver (which blocks USB D4 replies), PrintFix reports the exact queue and fix instead of generic busy status."
     }
   ],
-  "download_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.8/Setup_PrintFix_Reset_v1.4.8.exe",
-  "download_url_win7": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.8/Setup_PrintFix_Reset_Win7_8_v1.4.8.exe",
-  "portable_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.8/PrintFix-Reset.exe",
-  "portable_url_win7": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.8/PrintFix-Reset-Win7-8.exe",
-  "sha256_setup": "2332cfac2a2976b6643bbda9031fc79f01955648f503a36b6aaaf25d0247285d",
-  "sha256_setup_win7": "d7d7ee586799ee3c76dd5aa7d3dd2e590008ff18949c9134ea878d12cdfccd21",
-  "sha256_portable": "95958b96eb65694609242b91659bee77c4a5a93845eb1f62ffbba5b28b09d2d4",
-  "sha256_portable_win7": "320ca3caf7aba6fc401644eaa0e778c105ae96e86544e8f73ad5eb0986033816",
-  "release_notes_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/tag/v1.4.8"
+  "download_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.9/Setup_PrintFix_Reset_v1.4.9.exe",
+  "download_url_win7": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.9/Setup_PrintFix_Reset_Win7_8_v1.4.9.exe",
+  "portable_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.9/PrintFix-Reset.exe",
+  "portable_url_win7": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.9/PrintFix-Reset-Win7-8.exe",
+  "sha256_setup": "bcc4b3798c34cdfc7e0b1421a2160d6d072414e52d49e839d5e8517eeda3c876",
+  "sha256_setup_win7": "cb4cf2b2f1211d20213d0b6c7f9f79dbd24b628bcb1954c5d797a770c41e6194",
+  "sha256_portable": "ebe3393999775b8f57a48017226e04845503ea1bfc399f54af07b3f205cb0170",
+  "sha256_portable_win7": "88bf1e509e67ac369a000067535ca8b53c3180b32654e62641dbd121682111f6",
+  "release_notes_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/tag/v1.4.9"
 }
