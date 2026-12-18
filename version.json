@@ -1,49 +1,49 @@
 {
-  "version": "1.4.9",
-  "release_date": "2026-12-15",
-  "changelog": "v1.4.9 — Carga Inicial D4 (L5190/EcoTank), Filtro FAX/IEEE-1284 & Alerta Microsoft IPP:\n• [NOVO] Carga Inicial de Tinta via Canal D4 (L5190 e Linha Nova): Envia a Carga Inicial (0x0A) diretamente pelo canal D4 EPSON-CTRL (||) com confirmação da placa, tentando ESC | e Power Clean automático caso o modelo ignore um dos protocolos, sem confundir portas FAX.\n• [CORREÇÃO] Filtro Automático de Portas FAX & Nome Real IEEE-1284 (L5190): Ignora interfaces FAX (MI_03 / FAXoutService) na leitura USB e no Spooler Windows, identifica o modelo exato via descriptor IEEE-1284 e atualiza a chave nativa da L5190 ([151, 7]).\n• [MELHORIA] Aviso Inteligente de Driver Genérico 'Microsoft IPP Class Driver': Quando o Windows associa a impressora ao Microsoft IPP Class Driver (que bloqueia a leitura USB), o PrintFix avisa exatamente qual fila e driver trocar em vez de mostrar 'Ocupada'.",
-  "changelog_en": "v1.4.9 — D4 Initial Ink Charge (L5190/EcoTank), FAX/IEEE-1284 Filter & Microsoft IPP Alert:\n• [NEW] Initial Ink Charge over D4 EPSON-CTRL (L5190 & Modern EcoTank): Sends Service Ink Charge (0x0A) over D4 EPSON-CTRL (||) with board confirmation, cascading to ESC | and Power Clean fallback cleanly without hitting FAX ports.\n• [FIX] Automatic FAX Port Filter & Real IEEE-1284 Device Naming (L5190): Filters out FAX USBPRINT/Spooler interfaces, resolves true model names from IEEE-1284 IDs, and adds native L5190 key [151, 7].\n• [IMPROVED] Smart Detection of Generic 'Microsoft IPP Class Driver': When Windows binds a printer to Microsoft IPP Class Driver (which blocks USB D4 replies), PrintFix reports the exact queue and fix instead of generic busy status.",
+  "version": "1.5.0",
+  "release_date": "2026-12-17",
+  "changelog": "v1.5.0 — Auditoria de Segurança e Estabilidade (Win 10/11 & Win 7/8.1):\n• [CORREÇÃO] Estabilidade Crítica no Windows 7/8 e Motor USB (CancelIo / EEPROM): Corrige falha nos painéis de diagnóstico do Windows 7/8, elimina risco de crash em timeout USB (GetOverlappedResult após CancelIo), protege os endereços 0xC0/0xC1 com backup atômico e evita falsos positivos no Reset Canon e na limpeza Epson.\n• [MELHORIA] Precisão do Banco de Modelos (173) & Interface Mais Responsiva: Elimina colisões de nome entre famílias (ex.: L11160 com chip C9345 vs L111, L11050, L3550, L8050), trava cliques duplos no Reset, corrige o catálogo no Modo Claro e o último dia do Trial, e limpa cooldowns automaticamente em caso de erro.\n• [NOVO] Auto-Updater Blindado (HTTPS Oficial + SHA-256 Obrigatório) & Proteção do Laudo: Restringe downloads e redirecionamentos aos servidores oficiais HTTPS do GitHub com conferência SHA-256 obrigatória antes de executar, adiciona sandbox no preview do Laudo A4 e sanitização reforçada em notificações e exportação CSV.",
+  "changelog_en": "v1.5.0 — Security & Stability Hardening (Win 10/11 & Win 7/8.1):\n• [FIX] Critical Windows 7/8 & USB Engine Stability (CancelIo / EEPROM): Fixes Windows 7/8 diagnostic panels refresh error, prevents USB timeout crashes (GetOverlappedResult after CancelIo), protects 0xC0/0xC1 with atomic backups, and blocks false positives on Canon reset and Epson cleaning.\n• [IMPROVED] 173-Model Database Accuracy & Responsive Bench UI: Eliminates cross-family model matching collisions (L11160 vs L111, L11050, L3550, L8050), guards against double-click resets, fixes Light Mode catalog contrast and Trial last-day badge, and clears stuck cooldowns on errors.\n• [NEW] Hardened Auto-Updater (Official HTTPS + Mandatory SHA-256) & Report Sandboxing: Restricts update downloads and redirects to official GitHub HTTPS origins with mandatory SHA-256 verification before launch, sandboxes A4 report preview, and hardens notifications and CSV export.",
   "highlights": [
     {
-      "badge": "new",
-      "title": "Carga Inicial de Tinta via Canal D4 (L5190 e Linha Nova)",
-      "desc": "Envia a Carga Inicial (0x0A) diretamente pelo canal D4 EPSON-CTRL (||) com confirmação da placa, tentando ESC | e Power Clean automático caso o modelo ignore um dos protocolos, sem confundir portas FAX."
-    },
-    {
       "badge": "fix",
-      "title": "Filtro Automático de Portas FAX & Nome Real IEEE-1284 (L5190)",
-      "desc": "Ignora interfaces FAX (MI_03 / FAXoutService) na leitura USB e no Spooler Windows, identifica o modelo exato via descriptor IEEE-1284 e atualiza a chave nativa da L5190 ([151, 7])."
+      "title": "Estabilidade Crítica no Windows 7/8 e Motor USB (CancelIo / EEPROM)",
+      "desc": "Corrige falha nos painéis de diagnóstico do Windows 7/8, elimina risco de crash em timeout USB (GetOverlappedResult após CancelIo), protege os endereços 0xC0/0xC1 com backup atômico e evita falsos positivos no Reset Canon e na limpeza Epson."
     },
     {
       "badge": "improve",
-      "title": "Aviso Inteligente de Driver Genérico 'Microsoft IPP Class Driver'",
-      "desc": "Quando o Windows associa a impressora ao Microsoft IPP Class Driver (que bloqueia a leitura USB), o PrintFix avisa exatamente qual fila e driver trocar em vez de mostrar 'Ocupada'."
+      "title": "Precisão do Banco de Modelos (173) & Interface Mais Responsiva",
+      "desc": "Elimina colisões de nome entre famílias (ex.: L11160 com chip C9345 vs L111, L11050, L3550, L8050), trava cliques duplos no Reset, corrige o catálogo no Modo Claro e o último dia do Trial, e limpa cooldowns automaticamente em caso de erro."
+    },
+    {
+      "badge": "new",
+      "title": "Auto-Updater Blindado (HTTPS Oficial + SHA-256 Obrigatório) & Proteção do Laudo",
+      "desc": "Restringe downloads e redirecionamentos aos servidores oficiais HTTPS do GitHub com conferência SHA-256 obrigatória antes de executar, adiciona sandbox no preview do Laudo A4 e sanitização reforçada em notificações e exportação CSV."
     }
   ],
   "highlights_en": [
     {
-      "badge": "new",
-      "title": "Initial Ink Charge over D4 EPSON-CTRL (L5190 & Modern EcoTank)",
-      "desc": "Sends Service Ink Charge (0x0A) over D4 EPSON-CTRL (||) with board confirmation, cascading to ESC | and Power Clean fallback cleanly without hitting FAX ports."
-    },
-    {
       "badge": "fix",
-      "title": "Automatic FAX Port Filter & Real IEEE-1284 Device Naming (L5190)",
-      "desc": "Filters out FAX USBPRINT/Spooler interfaces, resolves true model names from IEEE-1284 IDs, and adds native L5190 key [151, 7]."
+      "title": "Critical Windows 7/8 & USB Engine Stability (CancelIo / EEPROM)",
+      "desc": "Fixes Windows 7/8 diagnostic panels refresh error, prevents USB timeout crashes (GetOverlappedResult after CancelIo), protects 0xC0/0xC1 with atomic backups, and blocks false positives on Canon reset and Epson cleaning."
     },
     {
       "badge": "improve",
-      "title": "Smart Detection of Generic 'Microsoft IPP Class Driver'",
-      "desc": "When Windows binds a printer to Microsoft IPP Class Driver (which blocks USB D4 replies), PrintFix reports the exact queue and fix instead of generic busy status."
+      "title": "173-Model Database Accuracy & Responsive Bench UI",
+      "desc": "Eliminates cross-family model matching collisions (L11160 vs L111, L11050, L3550, L8050), guards against double-click resets, fixes Light Mode catalog contrast and Trial last-day badge, and clears stuck cooldowns on errors."
+    },
+    {
+      "badge": "new",
+      "title": "Hardened Auto-Updater (Official HTTPS + Mandatory SHA-256) & Report Sandboxing",
+      "desc": "Restricts update downloads and redirects to official GitHub HTTPS origins with mandatory SHA-256 verification before launch, sandboxes A4 report preview, and hardens notifications and CSV export."
     }
   ],
-  "download_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.9/Setup_PrintFix_Reset_v1.4.9.exe",
-  "download_url_win7": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.9/Setup_PrintFix_Reset_Win7_8_v1.4.9.exe",
-  "portable_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.9/PrintFix-Reset.exe",
-  "portable_url_win7": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.4.9/PrintFix-Reset-Win7-8.exe",
-  "sha256_setup": "bcc4b3798c34cdfc7e0b1421a2160d6d072414e52d49e839d5e8517eeda3c876",
-  "sha256_setup_win7": "cb4cf2b2f1211d20213d0b6c7f9f79dbd24b628bcb1954c5d797a770c41e6194",
-  "sha256_portable": "ebe3393999775b8f57a48017226e04845503ea1bfc399f54af07b3f205cb0170",
-  "sha256_portable_win7": "88bf1e509e67ac369a000067535ca8b53c3180b32654e62641dbd121682111f6",
-  "release_notes_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/tag/v1.4.9"
+  "download_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.5.0/Setup_PrintFix_Reset_v1.5.0.exe",
+  "download_url_win7": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.5.0/Setup_PrintFix_Reset_Win7_8_v1.5.0.exe",
+  "portable_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.5.0/PrintFix-Reset.exe",
+  "portable_url_win7": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/download/v1.5.0/PrintFix-Reset-Win7-8.exe",
+  "sha256_setup": "bba78ad5d098920135ccfa122487eeae2efce2a9391ad4dc11cd53c42235800f",
+  "sha256_setup_win7": "7d9a33311bc150e800350ac4bd415ad6d4548a2d1edea431f11bb08ef71ebd4e",
+  "sha256_portable": "aa58740c11b94340c45709d1cd4757570b918d18130655bb0b4398e5cb38defb",
+  "sha256_portable_win7": "22610b34cea72563933602a646571c0e138dc92608630dafefd9bc61c5007808",
+  "release_notes_url": "https://github.com/buiuph35-debug/printfix-reset-releases/releases/tag/v1.5.0"
 }
